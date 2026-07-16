@@ -1,0 +1,148 @@
+import type { Product } from "@/types/product";
+
+const now = Date.now();
+const MIN = 60_000;
+
+// Products with varied drop states
+export const INITIAL_PRODUCTS: Product[] = [
+  {
+    id: "prod-001",
+    name: "VOID Runner 001",
+    description:
+      "Limited colorway. Reactive foam midsole, woven textile upper. 200 pairs worldwide.",
+    price: 285,
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    category: "Footwear",
+    totalStock: 12,
+    availableStock: 7,
+    dropAt: now - 5 * MIN,
+    status: "live",
+    watcherCount: 1248,
+  },
+  {
+    id: "prod-002",
+    name: "CRYO Technical Shell",
+    description:
+      "3-layer waterproof shell. Seam-sealed, pit-zip ventilation. Drop-exclusive colorblock.",
+    price: 520,
+    image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    category: "Outerwear",
+    totalStock: 20,
+    availableStock: 14,
+    dropAt: now - 2 * MIN,
+    status: "live",
+    watcherCount: 892,
+  },
+  {
+    id: "prod-003",
+    name: "SIGIL Mechanical TKL",
+    description:
+      "Custom POM switches, anodized aluminum case. Gasket-mounted. 75 units only.",
+    price: 340,
+    image: "https://images.unsplash.com/photo-1595044426077-d36d9236d54a?w=800&q=80",
+    category: "Tech",
+    totalStock: 15,
+    availableStock: 3,
+    dropAt: now - 8 * MIN,
+    status: "live",
+    watcherCount: 2104,
+  },
+  {
+    id: "prod-004",
+    name: "ONYX Wireless ANC",
+    description:
+      "40mm graphene drivers, 32-hour battery. Matte ceramic finish. Limited run.",
+    price: 420,
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    category: "Audio",
+    totalStock: 30,
+    availableStock: 0,
+    dropAt: now - 15 * MIN,
+    status: "sold_out",
+    watcherCount: 3401,
+  },
+  {
+    id: "prod-005",
+    name: "FRAME 35mm Film Camera",
+    description:
+      "Reworked classic body, re-coated optics, 1/1000s max shutter. Custom leather wrap.",
+    price: 680,
+    image: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80",
+    category: "Photography",
+    totalStock: 8,
+    availableStock: 2,
+    dropAt: now - 3 * MIN,
+    status: "live",
+    watcherCount: 1677,
+  },
+  {
+    id: "prod-006",
+    name: "ARC Utility Vest",
+    description:
+      "14-pocket modular carry system. CORDURA® ripstop. Attachment rail compatible.",
+    price: 195,
+    image: "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=800&q=80",
+    category: "Apparel",
+    totalStock: 25,
+    availableStock: 18,
+    dropAt: now + 3 * MIN,
+    status: "upcoming",
+    watcherCount: 567,
+  },
+  {
+    id: "prod-007",
+    name: "GHOST Ceramic Watch",
+    description:
+      "Zirconia ceramic case, Swiss automatic movement. Exhibition caseback. 50 pieces.",
+    price: 1200,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    category: "Accessories",
+    totalStock: 10,
+    availableStock: 0,
+    dropAt: now - 20 * MIN,
+    status: "sold_out",
+    watcherCount: 4821,
+  },
+  {
+    id: "prod-008",
+    name: "PRISM Collectible Figure",
+    description:
+      "Hand-painted resin. 28cm. Certificate of authenticity. Artist collaboration.",
+    price: 165,
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    category: "Collectibles",
+    totalStock: 40,
+    availableStock: 22,
+    dropAt: now + 7 * MIN,
+    status: "upcoming",
+    watcherCount: 389,
+  },
+  {
+    id: "prod-009",
+    name: "LUMEN LED Desk Panel",
+    description:
+      "Tunable 2700–6500K. CRI 97. Magnetic attachment system. Limited studio edition.",
+    price: 280,
+    image: "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&q=80",
+    category: "Tech",
+    totalStock: 18,
+    availableStock: 9,
+    dropAt: now - 1 * MIN,
+    status: "live",
+    watcherCount: 743,
+  },
+  {
+    id: "prod-010",
+    name: "VAULT Leather Cardholder",
+    description:
+      "Full-grain Italian calfskin. RFID blocking. 4-card capacity. Micro-debossed logo.",
+    price: 95,
+    image: "https://images.unsplash.com/photo-1559628233-100c798642d8?w=800&q=80",
+    category: "Accessories",
+    totalStock: 60,
+    availableStock: 31,
+    dropAt: now + 12 * MIN,
+    status: "upcoming",
+    watcherCount: 201,
+  },
+];
